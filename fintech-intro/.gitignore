@@ -1,0 +1,7 @@
+# personal photos and generated media stay out of git
+assets/
+out/
+render/still_*.jpg
+render/sheet*.jpg
+audio/*.mp3
+audio/*.wav

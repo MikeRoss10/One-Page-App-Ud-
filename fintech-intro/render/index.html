@@ -361,18 +361,18 @@ function render(t){
   // ---- S6: Pratik (14.3 - 16.9)
   if(t>T.pratik && t<T.prajwal+0.5){ const L=t-T.pratik; const a=prog(t,T.pratik,T.pratik+.3)*(1-prog(t,T.prajwal-.15,T.prajwal+.3)); const slide=eOut(clamp(L*2.2));
     ctx.save(); ctx.globalAlpha=a; neural(W/2, 300, 900, 360, t, .35);
-    photoCard(imgs.pratik, t, L, {x:90+(1-slide)*600, y:250, w:900, h:1050, side:1, color:C.teal, zoom:1.15, fx:.62, fy:.15});
+    photoCard(imgs.pratik, t, L, {x:90+(1-slide)*600, y:250, w:900, h:1050, side:1, color:C.teal, zoom:1.1, fx:.5, fy:.2});
     nameTag('PRATIK', 'AI & Software Engineering', 'Technology side of FinTech', 110, 1480, L-.15, C.teal, 'left'); ctx.restore(); }
   // ---- S7: Prajwal (16.7 - 19.5)
   if(t>T.prajwal && t<T.both+0.5){ const L=t-T.prajwal; const a=prog(t,T.prajwal,T.prajwal+.3)*(1-prog(t,T.both-.15,T.both+.3)); const slide=eOut(clamp(L*2.2));
     ctx.save(); ctx.globalAlpha=a; candles(140, 140, 800, 300, L+1, .35, 0);
-    photoCard(imgs.prajwal, t, L, {x:90-(1-slide)*600, y:250, w:900, h:1050, side:-1, color:ACC, zoom:1.1, fx:.5, fy:.2});
+    photoCard(imgs.prajwal, t, L, {x:90-(1-slide)*600, y:250, w:900, h:1050, side:-1, color:ACC, zoom:1.15, fx:.62, fy:.15});
     nameTag('PRAJWAL', 'Finance & Accounting', 'CA Finalist', W-110, 1480, L-.15, ACC, 'right'); ctx.restore(); }
   // ---- S8: both together (19.35 - 22.6)
   if(t>T.both && t<T.end+0.4){ const L=t-T.both; const a=prog(t,T.both,T.both+.3)*(1-prog(t,T.end-.1,T.end+.3)); const sl=eOut(clamp(L*2));
     ctx.save(); ctx.globalAlpha=a;
-    photoCard(imgs.pratik, t, L, {x:40-(1-sl)*500, y:330, w:490, h:860, side:1, color:C.teal, zoom:1.25, fx:.6, fy:.12});
-    photoCard(imgs.prajwal, t, L, {x:550+(1-sl)*500, y:330, w:490, h:860, side:-1, color:ACC, zoom:1.2, fx:.5, fy:.18});
+    photoCard(imgs.pratik, t, L, {x:40-(1-sl)*500, y:330, w:490, h:860, side:1, color:C.teal, zoom:1.2, fx:.5, fy:.18});
+    photoCard(imgs.prajwal, t, L, {x:550+(1-sl)*500, y:330, w:490, h:860, side:-1, color:ACC, zoom:1.25, fx:.6, fy:.12});
     text('PRATIK', 285, 1110, {size:62, weight:900, spacing:4, alpha:sl}); text('PRAJWAL', 795, 1110, {size:62, weight:900, spacing:4, alpha:sl});
     const xa=eOut(prog(t,T.both+.25,T.both+.6)); ctx.save(); ctx.translate(W/2,760); ctx.scale(lerp(2,1,xa),lerp(2,1,xa));
     gradText('×', 0, 0, 220, ACC, C.teal, {alpha:xa, weight:300, glow:60}); ctx.restore();

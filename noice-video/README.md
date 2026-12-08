@@ -1,8 +1,10 @@
 # Unveil with Eresh — Noice (Swiggy Instamart) reel
 
-2:00 vertical reel (1080×1920, 30 fps) built in Remotion.
+~2:30 vertical reel (1080×1920, 30 fps) built in Remotion. The length follows the voiceover.
 
-- **Characters/scenes:** original painterly "Arcane-style" art made with Canva image generation (`public/chars/`)
+- **Voiceover:** deep British male voice (Kokoro open-source TTS, voice `bm_lewis`, with a bass boost and compression), in `public/vo/s1–s6.wav`. ElevenLabs was out of credits.
+- **Captions:** word-synced to the voiceover (`src/words.json`). Every scene cue is triggered by the spoken word.
+- **Characters:** flat vector motion-graphic characters in an Indian style, drawn in code (`src/chars.tsx`). They blink, lip-sync (narrator) and stir, ride, wave, etc.
 - **SFX only, no BGM:** ElevenLabs sound effects (`public/sfx/`): whoosh, pop, stamp, clock, shutter, scooter, cha-ching, alarm, sparkle
 - **Motion:** kinetic type, Ken Burns parallax, embers, news headline cards, counters, flow and feedback-loop diagrams, risk cards, and a truck-art border
 

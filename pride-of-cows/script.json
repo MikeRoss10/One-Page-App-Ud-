@@ -1,0 +1,377 @@
+{
+ "title": "The ₹170 Milk",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Imagine needing an invite… just to buy milk.",
+     "spoken": "Imagine needing an invite... just to buy milk.",
+     "hero": "an engraved invitation card; the milk bottle",
+     "typed": "BY INVITATION ONLY",
+     "gap_after": 0.8
+    },
+    {
+     "id": 2,
+     "text": "Who does that?",
+     "spoken": "Who does that?",
+     "hero": "push in on the invitation",
+     "typed": ""
+    },
+    {
+     "id": 3,
+     "text": "But that's exactly how this milk started.",
+     "spoken": "But that's exactly how this milk started.",
+     "hero": "the milk bottle",
+     "typed": ""
+    },
+    {
+     "id": 4,
+     "text": "Someone had to let you in.",
+     "spoken": "Someone had to let you in.",
+     "hero": "stamp on the invitation",
+     "typed": "stamp MEMBERS ONLY"
+    },
+    {
+     "id": 5,
+     "text": "And who got in?",
+     "spoken": "And who got in?",
+     "hero": "pull back: three empty frames",
+     "typed": ""
+    },
+    {
+     "id": 6,
+     "text": "Sachin Tendulkar. Amitabh Bachchan. The Ambanis.",
+     "spoken": "Sachin Tendulkar. Amitabh Bachchan. The Ambanis.",
+     "hero": "three portraits, name bars on each name",
+     "typed": "SACHIN TENDULKAR · AMITABH BACHCHAN · THE AMBANIS"
+    },
+    {
+     "id": 7,
+     "text": "Today it costs ₹170 a litre, nearly 3 times Amul.",
+     "spoken": "Today it costs a hundred and seventy rupees a litre, nearly three times Amul.",
+     "hero": "counter ₹170 per litre; 3x AMUL",
+     "typed": "₹170 / LITRE · 3× AMUL"
+    },
+    {
+     "id": 8,
+     "text": "So what is this milk… and how did it pull this off?",
+     "spoken": "So what is this milk... and how did it pull this off?",
+     "hero": "pull back over the hook; title",
+     "typed": "title THE ₹170 MILK",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T02_right",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Because in India, milk isn't a product. It's a right.",
+     "spoken": "Because in India, milk isn't a product. It's a right.",
+     "hero": "card PRODUCT struck through, RIGHT in gold",
+     "typed": "PRODUCT · RIGHT"
+    },
+    {
+     "id": 10,
+     "text": "When Amul raises its price by even ₹2, it makes the news.",
+     "spoken": "When Amul raises its price by even two rupees, it makes the news.",
+     "hero": "counter +₹2; headline card",
+     "typed": "+₹2 · AMUL PRICE HIKE"
+    },
+    {
+     "id": 11,
+     "text": "Nobody brags about their milk.",
+     "spoken": "Nobody brags about their milk.",
+     "hero": "plain milk packet card dims",
+     "typed": ""
+    },
+    {
+     "id": 12,
+     "text": "So turning milk into a luxury brand? That should be impossible.",
+     "spoken": "So turning milk into a luxury brand? That should be impossible.",
+     "hero": "LUXURY MILK? stamp IMPOSSIBLE",
+     "typed": "LUXURY MILK? · stamp IMPOSSIBLE"
+    },
+    {
+     "id": 13,
+     "text": "Unless you change what the milk is.",
+     "spoken": "Unless you change what the milk is.",
+     "hero": "underline; camera turns to the farm",
+     "typed": "",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T03_address",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Normal packet milk is collected from thousands of farmers and mixed together in one tanker.",
+     "spoken": "Normal packet milk is collected from thousands of farmers and mixed together in one tanker.",
+     "hero": "dots converge into a tanker",
+     "typed": "THOUSANDS OF FARMERS → 1 TANKER"
+    },
+    {
+     "id": 15,
+     "text": "Nobody knows which cow it came from.",
+     "spoken": "Nobody knows which cow it came from.",
+     "hero": "a question mark over the tanker",
+     "typed": "SOURCE: ?"
+    },
+    {
+     "id": 16,
+     "text": "So one company did the opposite.",
+     "spoken": "So one company did the opposite.",
+     "hero": "arrow whips across",
+     "typed": ""
+    },
+    {
+     "id": 17,
+     "text": "Parag Milk Foods, the people behind Gowardhan ghee, built one farm near Pune.",
+     "spoken": "Parag Milk Foods, the people behind Gowardhan ghee, built one farm near Pune.",
+     "hero": "card PARAG MILK FOODS; map pin PUNE",
+     "typed": "PARAG MILK FOODS · GOWARDHAN · PUNE"
+    },
+    {
+     "id": 18,
+     "text": "Its own cows.",
+     "spoken": "Its own cows.",
+     "hero": "the cows still",
+     "typed": ""
+    },
+    {
+     "id": 19,
+     "text": "Machines that milk 50 cows in 7 minutes.",
+     "spoken": "Machines that milk fifty cows in seven minutes.",
+     "hero": "rotary parlour still; counters 50 and 7",
+     "typed": "50 COWS · 7 MIN"
+    },
+    {
+     "id": 20,
+     "text": "No human hand touches the milk, no mixing, at your door within hours.",
+     "spoken": "No human hand touches the milk, no mixing, at your door within hours.",
+     "hero": "card of three ticks",
+     "typed": "0 HANDS · 0 MIXING · HOURS"
+    },
+    {
+     "id": 21,
+     "text": "Milk with an address, like wine from one vineyard.",
+     "spoken": "Milk with an address, like wine from one vineyard.",
+     "hero": "vineyard still beside the bottle",
+     "typed": "SINGLE ORIGIN"
+    },
+    {
+     "id": 22,
+     "text": "They called it Pride of Cows.",
+     "spoken": "They called it Pride of Cows.",
+     "hero": "title PRIDE OF COWS",
+     "typed": "PRIDE OF COWS",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T04_guest_list",
+   "lines": [
+    {
+     "id": 23,
+     "text": "And here's where it gets crazy. They didn't put it in shops.",
+     "spoken": "And here's where it gets crazy. They didn't put it in shops.",
+     "hero": "stamp NOT IN SHOPS",
+     "typed": "stamp NOT IN SHOPS"
+    },
+    {
+     "id": 24,
+     "text": "The team wrote down a list of 100 dream customers, the people India copies.",
+     "spoken": "The team wrote down a list of a hundred dream customers, the people India copies.",
+     "hero": "the list (recreation); counter 100",
+     "typed": "DREAM LIST (recreation) · 100"
+    },
+    {
+     "id": 25,
+     "text": "In 2011, they launched in South Mumbai with just 175 homes.",
+     "spoken": "In twenty eleven, they launched in South Mumbai with just a hundred and seventy-five homes.",
+     "hero": "2011; pin SOUTH MUMBAI; 175 dots",
+     "typed": "2011 · SOUTH MUMBAI · 175 HOMES"
+    },
+    {
+     "id": 26,
+     "text": "Invite-only. You couldn't buy it. You had to be let in.",
+     "spoken": "Invite-only. You couldn't buy it. You had to be let in.",
+     "hero": "stamp INVITE ONLY on the invitation",
+     "typed": "stamp INVITE ONLY"
+    },
+    {
+     "id": 27,
+     "text": "Soon Sachin, Amitabh, Hrithik and the Ambanis were on the delivery route.",
+     "spoken": "Soon Sachin, Amitabh, Hrithik and the Ambanis were on the delivery route.",
+     "hero": "a route links four portraits",
+     "typed": "HRITHIK ROSHAN"
+    },
+    {
+     "id": 28,
+     "text": "Now think about it. If the Ambanis drink your milk, do you even need an ad?",
+     "spoken": "Now think about it. If the Ambanis drink your milk, do you even need an ad?",
+     "hero": "AD BUDGET struck through",
+     "typed": "AD BUDGET",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T05_exclusive",
+   "lines": [
+    {
+     "id": 29,
+     "text": "That's how milk got a luxury price. ₹170 a litre.",
+     "spoken": "That's how milk got a luxury price. A hundred and seventy rupees a litre.",
+     "hero": "counter ₹170",
+     "typed": "₹170"
+    },
+    {
+     "id": 30,
+     "text": "Amul? ₹62.",
+     "spoken": "Amul? Sixty-two.",
+     "hero": "counter ₹62 beside it",
+     "typed": "₹62 · AMUL"
+    },
+    {
+     "id": 31,
+     "text": "And people pay it happily.",
+     "spoken": "And people pay it happily.",
+     "hero": "pen circle round ₹170",
+     "typed": ""
+    },
+    {
+     "id": 32,
+     "text": "Because when something is hard to get, and the right people already have it,",
+     "spoken": "Because when something is hard to get, and the right people already have it,",
+     "hero": "two cards: HARD TO GET, THE RIGHT PEOPLE",
+     "typed": "SCARCITY · SOCIAL PROOF"
+    },
+    {
+     "id": 33,
+     "text": "the price stops feeling expensive. It starts feeling exclusive.",
+     "spoken": "the price stops feeling expensive. It starts feeling exclusive.",
+     "hero": "EXPENSIVE struck, EXCLUSIVE in gold",
+     "typed": "EXPENSIVE → EXCLUSIVE",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T06_playbook",
+   "lines": [
+    {
+     "id": 34,
+     "text": "And like every luxury brand, it didn't stop at one product.",
+     "spoken": "And like every luxury brand, it didn't stop at one product.",
+     "hero": "the product row begins",
+     "typed": ""
+    },
+    {
+     "id": 35,
+     "text": "Ghee at ₹2,500 a litre.",
+     "spoken": "Ghee at two thousand five hundred rupees a litre.",
+     "hero": "counter ₹2,500 under GHEE",
+     "typed": "GHEE ₹2,500 / L"
+    },
+    {
+     "id": 36,
+     "text": "Paneer, curd, Greek yogurt.",
+     "spoken": "Paneer, curd, Greek yogurt.",
+     "hero": "three product cards",
+     "typed": "PANEER · CURD · GREEK YOGURT"
+    },
+    {
+     "id": 37,
+     "text": "The farm grew past 5,000 cows.",
+     "spoken": "The farm grew past five thousand cows.",
+     "hero": "counter 5,000 cows",
+     "typed": "5,000+ COWS"
+    },
+    {
+     "id": 38,
+     "text": "Kareena Kapoor and Athiya Shetty became its faces.",
+     "spoken": "Kareena Kapoor and Athiya Shetty became its faces.",
+     "hero": "two portraits with name bars",
+     "typed": "KAREENA KAPOOR · ATHIYA SHETTY"
+    },
+    {
+     "id": 39,
+     "text": "And Pride of Cows, with Parag's protein brand Avvatar, now does ₹154 crore every quarter.",
+     "spoken": "And Pride of Cows, with Parag's protein brand Avatar, now does a hundred and fifty-four crore rupees every quarter.",
+     "hero": "counter ₹154 CR per quarter",
+     "typed": "₹154 CR / QUARTER · + AVVATAR"
+    },
+    {
+     "id": 40,
+     "text": "Up 71%.",
+     "spoken": "Up seventy-one percent.",
+     "hero": "counter +71%",
+     "typed": "+71%",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T07_ending",
+   "lines": [
+    {
+     "id": 41,
+     "text": "And the funny part? The invite-only milk is now on Blinkit.",
+     "spoken": "And the funny part? The invite-only milk is now on Blinkit.",
+     "hero": "card BLINKIT",
+     "typed": "BLINKIT · 10-MIN DELIVERY"
+    },
+    {
+     "id": 42,
+     "text": "Anyone can order it in minutes.",
+     "spoken": "Anyone can order it in minutes.",
+     "hero": "counter minutes",
+     "typed": "IN MINUTES"
+    },
+    {
+     "id": 43,
+     "text": "But it still feels like an invite.",
+     "spoken": "But it still feels like an invite.",
+     "hero": "back to the invitation",
+     "typed": ""
+    },
+    {
+     "id": 44,
+     "text": "That's the business.",
+     "spoken": "That's the business.",
+     "hero": "pull back over the board",
+     "typed": ""
+    },
+    {
+     "id": 45,
+     "text": "They never sold you milk.",
+     "spoken": "They never sold you milk.",
+     "hero": "the bottle",
+     "typed": "",
+     "gap_after": 0.8
+    },
+    {
+     "id": 46,
+     "text": "They sold you the feeling of being let in.",
+     "spoken": "They sold you the feeling of being let in.",
+     "hero": "stamp YOU'RE IN on the invitation; whole board",
+     "typed": "stamp YOU'RE IN"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "All facts and figures are from the client's script (Pride_of_Cows_reel_voiceover.docx). Not independently verified in this build:",
+  "Price ₹170/litre vs Amul ₹62/litre; ghee ₹2,500/litre; launch 2011 South Mumbai with 175 homes; list of 100 dream customers;",
+  "rotary milking 50 cows in 7 minutes; farm past 5,000 cows; Pride of Cows + Avvatar ₹154 crore per quarter, up 71%;",
+  "celebrity customers (Sachin Tendulkar, Amitabh Bachchan, Hrithik Roshan, the Ambanis) and brand faces (Kareena Kapoor, Athiya Shetty).",
+  "Avvatar is spoken 'Avatar' for the scratch voice."
+ ]
+}

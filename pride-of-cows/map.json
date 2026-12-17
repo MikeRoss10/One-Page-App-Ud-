@@ -1,0 +1,9 @@
+{"maps": [{
+ "name": "india",
+ "source": "assets/data/countries50.geojson",
+ "projection": {"type": "albers", "lon0": 80, "lat0": 22, "p1": 12, "p2": 32},
+ "keep": ["India"],
+ "neighbors": {"source": "assets/data/countries50.geojson", "keep": ["Pakistan", "Nepal", "China", "Bangladesh", "Sri Lanka", "Bhutan", "Myanmar"], "dark": ["Pakistan", "Nepal", "China", "Bangladesh", "Sri Lanka", "Bhutan", "Myanmar"], "clip": [64, 4, 100, 38]},
+ "frame": [66, 6, 98, 36],
+ "places": {"Pune": [18.52, 73.86], "South Mumbai": [18.93, 72.83]}
+}]}

@@ -1,0 +1,105 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "A01",
+   "file": "bottle.jpg",
+   "kind": "photo",
+   "what": "Glass milk bottle (AI still, Canva)",
+   "crop": [
+    0.2,
+    0.0,
+    0.8,
+    1.0
+   ],
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A02",
+   "file": "cows.jpg",
+   "kind": "photo",
+   "what": "Holstein cows in a modern barn (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A03",
+   "file": "parlour.jpg",
+   "kind": "photo",
+   "what": "Rotary milking parlour (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A04",
+   "file": "tanker.jpg",
+   "kind": "photo",
+   "what": "Milk tanker on a rural highway (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A05",
+   "file": "vineyard.jpg",
+   "kind": "photo",
+   "what": "Single-estate vineyard (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A06",
+   "file": "products.jpg",
+   "kind": "photo",
+   "what": "Ghee, paneer, curd, yogurt (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "A07",
+   "file": "pouches.jpg",
+   "kind": "photo",
+   "what": "Everyday milk pouches in a crate (AI still, Canva)",
+   "credit": "AI-generated illustration (Canva)",
+   "license": "Generated for this film"
+  },
+  {
+   "id": "P_SACHIN",
+   "kind": "photo",
+   "what": "Sachin Tendulkar",
+   "commons": "File:Sachin Tendulkar cropped.jpg",
+   "file": "P_SACHIN.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Blnguyen",
+   "source": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_cropped.jpg",
+   "license_ok": true
+  },
+  {
+   "id": "P_AMITABH",
+   "kind": "photo",
+   "what": "Amitabh Bachchan",
+   "commons": "File:BACHCHAN Amitabh 03-24x30-2009.jpg"
+  },
+  {
+   "id": "P_AMBANI",
+   "kind": "photo",
+   "what": "The Ambani family",
+   "commons": "File:Ambani Family at reception of Deepika and Ranveer 2018.jpg"
+  },
+  {
+   "id": "P_KAREENA",
+   "kind": "photo",
+   "what": "Kareena Kapoor",
+   "commons": "File:Kareena Kapoor in 2018.jpg"
+  },
+  {
+   "id": "P_ATHIYA",
+   "kind": "photo",
+   "what": "Athiya Shetty",
+   "commons": "File:Athiya Shetty snapped at 'Hero' media meet.jpg"
+  }
+ ],
+ "recreations": [
+  "The 'dream list' page is drawn in code as an illustration; it shows no names."
+ ]
+}

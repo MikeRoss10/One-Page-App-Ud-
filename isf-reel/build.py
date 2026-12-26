@@ -1,5 +1,5 @@
 import sys,os,subprocess,numpy as np,cv2
-r=sys.argv[1];sys.path.insert(0,r+'/py');cv2.setNumThreads(1)
+r=sys.argv[1];FRD=r+'/fr'+os.environ.get('VAR','A');sys.path.insert(0,r+'/py');cv2.setNumThreads(1)
 from edl import *;from seg import *
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from concurrent.futures import ProcessPoolExecutor
@@ -141,12 +141,12 @@ def run(j):
     fn,x=j;o=globals()[fn](x);rng=np.random.default_rng(len(o))
     for i,f in o.items():
         f=f+rng.normal(0,.010,(H,W,1)).astype(np.float32)*(f.max()>.02)
-        cv2.imwrite(f'{r}/fr/{i:04d}.png',np.clip(f*255,0,255).astype(np.uint8),[cv2.IMWRITE_PNG_COMPRESSION,1])
+        cv2.imwrite(f'{FRD}/{i:04d}.png',np.clip(f*255,0,255).astype(np.uint8),[cv2.IMWRITE_PNG_COMPRESSION,1])
     return sorted(o)
 if __name__=='__main__':
-    os.makedirs(r+'/fr',exist_ok=True);J=[('j_title',0),('j_mont',0)]+[('j_push',x) for x in PUSH]+[('j_block',x) for x in BLOCKS]+[('j_shot',x) for x in SHOTS]
+    os.makedirs(FRD,exist_ok=True);J=[('j_title',0),('j_mont',0)]+[('j_push',x) for x in PUSH]+[('j_block',x) for x in BLOCKS]+[('j_shot',x) for x in SHOTS]
     if len(sys.argv)>2:
         w=sys.argv[2].split(',');J=[j for j in J if j[0] in w]
-    cv2.imwrite(r+'/fr/0000.png',np.zeros((H,W,3),np.uint8))
+    cv2.imwrite(FRD+'/0000.png',np.zeros((H,W,3),np.uint8))
     with ProcessPoolExecutor(4) as e:list(e.map(run,J))
-    m=[i for i in range(N) if not os.path.exists(f'{r}/fr/{i:04d}.png')];print('missing',m)
+    m=[i for i in range(N) if not os.path.exists(f'{FRD}/{i:04d}.png')];print('missing',m)

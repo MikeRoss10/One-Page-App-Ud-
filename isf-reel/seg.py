@@ -24,7 +24,7 @@ def load(root,c,n):
             s=i if W/a>.7 else i
             o.append(cv2.warpAffine(s,M,(W,H),flags=cv2.INTER_AREA if a<=W else cv2.INTER_LINEAR))
         return np.stack(o)
-    key=hashlib.md5(json.dumps([c,n],sort_keys=True).encode()).hexdigest()[:14];q=f'{root}/seg/{key}.npy'
+    key=hashlib.md5(json.dumps([{k:z for k,z in c.items() if k!='me'},n],sort_keys=True).encode()).hexdigest()[:14];q=f'{root}/seg/{key}.npy'
     if os.path.exists(q):return np.load(q)
     w,h,pq=probe(p);vf=[]
     if c.get('rot'):vf.append('transpose=%d'%c['rot']);w,h=h,w

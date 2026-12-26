@@ -1,1 +1,1 @@
-cd "$1"; ffmpeg -v error -y -framerate 30 -i fr/%04d.png -i out/bgm.wav -vf "pad=1080:1920:0:656:black,format=yuv420p" -c:v libx264 -preset medium -crf 17 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -movflags +faststart -t 27.43 "$2"
+cd "$1"; ffmpeg -v error -y -framerate 30 -i fr$3/%04d.png -i out/bgm.wav -vf "pad=1080:1920:0:656:black,format=yuv420p" -c:v libx264 -preset medium -crf 17 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -movflags +faststart -t 27.43 "$2"

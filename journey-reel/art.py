@@ -84,7 +84,7 @@ def poster(name,cut,seed,scale,dy,cap=None,capsz=120,w=1100,h=1300,dx=0):
         else:ink=np.maximum(ink,t)
     ink=np.maximum(ink,splat(h,w,seed+4,10,17)*.9*(1 if not cut else .0));c=c*(1-ink[...,None]*.96)
     burn=np.clip(1-e/.020,0,1)[...,None];c=c*(1-burn*.88);save(name,c,a)
-poster('poster1',None,11,1,0,'ATTENTION\nIS THE NEW\nCURRENCY',205)
+poster('poster1',None,11,1,0,'NO SCRIPT.\nJUST\nMY LIFE.',192)
 poster('poster2','stare',14,1.18,.03,'MARKETER BY DAY',80,dx=-150)
 poster('poster3','phones',19,1.02,.02,'CREATOR BY NIGHT',78,dx=-20)
 poster('wp1','smirk',23,.98,.08,dx=0);poster('wp2','peace',27,1.0,.04,dx=60);poster('wp3','p_nora',29,1.0,.06,dx=-60)
@@ -133,7 +133,7 @@ def facade(name,seed,signs):
     al=np.ones((H,W),np.float32);ed=30+18*noise(1,W,60,3,seed)[0]
     for x in range(W):al[:int(ed[x]),x]=0
     save(name,a,al)
-facade('fac1',21,['REELS','HOOKS','ROI','BRAND','STORY','COFFEE']);facade('fac2',22,['IDEAS','EDIT','MONEY','GROWTH','TRENDS','CLIENTS'])
+#facade('fac1',21,['REELS','HOOKS','ROI','BRAND','STORY','COFFEE']);facade('fac2',22,['IDEAS','EDIT','MONEY','GROWTH','TRENDS','CLIENTS'])
 # ---- street gate
 W,H=1800,1200;im=Image.new('RGBA',(W,H));d=ImageDraw.Draw(im)
 for x in(60,1560):
@@ -181,7 +181,7 @@ def planks(name,w,h,pw,base,red,seed,vert=True):
     a=np.asarray(im).astype(np.float32)*(.45+1.0*noise(h,w,300,5,seed))[...,None]
     if red:a=a*(1-.8*np.clip(noise(h,w,420,4,seed+3)*2.6-1.35,0,1)[...,None]*red)+np.float32([176,10,8])*np.clip(noise(h,w,420,4,seed+3)*2.6-1.35,0,1)[...,None]*red*.8;s=splat(h,w,seed,60,15)[...,None]*red;a=a*(1-s)+np.float32([200,14,10])*s
     save(name,a)
-planks('floor',2048,2048,128,(74,54,46),.55,31);planks('deck',1400,1400,100,(38,42,50),.18,33)
+planks('floor',2048,2048,128,(80,66,60),.16,31);planks('deck',1400,1400,100,(38,42,50),.18,33)
 planks('table',1800,900,1800//1,(92,26,34),.35,35)
 im=Image.open(T+'table.png');d=ImageDraw.Draw(im);R=np.random.default_rng(4)
 for y in range(0,900,112):J(d,[(0,y),(1800,y+R.uniform(-6,6))],(8,4,7),8,5)
@@ -196,11 +196,11 @@ for s,(x0,x1) in enumerate([(55,645),(655,1245)]):
     d.polygon([(x0,60+20*(s==0)),(x1,60+20*(s==1)),(x1,785),(x0,785)],fill=(240,200,132),outline=(6,6,9))
     for y in range(190,770,74):J(d,[(x0+26,y),(x1-26,y)],(176,128,66),3)
 J(d,[(650,70),(650,790)],(40,20,8),10)
-mk=font('permanent-marker',56);d.text((95,112),'Date: Day 00',font=font('caveat-brush',58),fill=(40,22,14));d.text((880,112),'Date: Day 01',font=font('caveat-brush',58),fill=(40,22,14))
-for i,t in enumerate(['someday','next monday','when i\'m ready','after one more course']):
+mk=font('permanent-marker',56);d.text((95,112),'old me',font=font('caveat-brush',58),fill=(40,22,14));d.text((1010,112),'now',font=font('caveat-brush',58),fill=(40,22,14))
+for i,t in enumerate(['overthinking','waiting','what will','people say?']):
     f=font('caveat-brush',72);y=212+i*140;d.text((105,y),t,font=f,fill=(52,30,20));J(d,[(92,y+48),(110+f.getlength(t),y+40)],(150,10,8),9,6)
-for i,t in enumerate(['JUST','START.']):
-    f=font('permanent-marker',150);d.text((950-f.getlength(t)/2,232+i*205),t,font=f,fill=(16,10,10))
+for i,t in enumerate(['JUST','POST IT.']):
+    f=font('permanent-marker',136);d.text((950-f.getlength(t)/2,232+i*205),t,font=f,fill=(16,10,10))
 J(d,[(770,690),(1130,668)],(190,14,10),15,7);J(d,[(840,724),(1080,708)],(190,14,10),9,7)
 x=np.asarray(im).astype(np.float32);save('book',x[...,:3]*(.80+.3*noise(H,W,160,5,6))[...,None],x[...,3]/255)
 im=Image.new('RGBA',(700,130));d=ImageDraw.Draw(im);d.rounded_rectangle([90,30,470,100],20,fill=(224,96,28),outline=(6,6,9),width=8);d.rounded_rectangle([430,24,680,106],20,fill=(26,24,30),outline=(6,6,9),width=8);d.polygon([(96,34),(96,96),(10,65)],fill=(236,206,150),outline=(6,6,9));d.line([(120,46),(420,46)],fill=(255,170,90),width=8);im.save(T+'pen.png')
@@ -219,12 +219,13 @@ for k in range(22):
     y=k*48;d.ellipse([326 if k%2 else 336,y,374 if k%2 else 364,y+62],outline=(120,112,110),width=10)
 d.ellipse([110,960,590,1440],fill=(6,6,9));d.ellipse([130,980,570,1420],fill=(176,20,14));d.ellipse([170,1000,470,1240],fill=(226,48,24));d.polygon([(280,1090),(280,1310),(470,1200)],fill=(255,232,190),outline=(6,6,9));im.save(T+'ball.png')
 # ---- floor title
-W,H=1800,1100;im=Image.new('RGBA',(W,H));d=ImageDraw.Draw(im);f=font('anton',520);t='JOURNEY';w=f.getlength(t);d.text(((W-w)/2,270),t,font=f,fill=(216,14,12,255));d.text(((W-w)/2+4,176),'THE',font=font('anton',150),fill=(216,14,12,255))
-x=np.asarray(im).astype(np.float32);al=x[...,3]/255*np.clip(noise(H,W,16,3,61)*9-1.5,0,1);c=x[...,:3]*(.75+.45*noise(H,W,90,3,62))[...,None]
-im2=Image.new('L',(W,H));d2=ImageDraw.Draw(im2);f=font('cinzel-decorative',215);w=f.getlength('Day One');d2.text(((W-w)/2,488),'Day One',font=f,fill=255,stroke_width=5);m=np.asarray(im2).astype(np.float32)/255
-o=cv2.dilate(m,np.ones((19,19)));o=cv2.GaussianBlur(o,(0,0),2);y=np.mgrid[0:H,0:W][0];met=(.62+.38*np.cos((y-560)/300*math.pi*2.2))*(.7+.5*noise(H,W,30,4,63));met=np.clip(met,.25,1.08)[...,None]*np.float32([246,240,236])
+W,H=2000,1100;im=Image.new('L',(W,H));d=ImageDraw.Draw(im);f=font('anton',640);t='MY LIFE';w=f.getlength(t);d.text(((W-w)/2,110),t,font=f,fill=255);al=np.asarray(im).astype(np.float32)/255
+cut=np.clip(noise(H,W,16,3,61)*9-1.5,0,1);al=al*cut;c=np.ones((H,W,3),np.float32)*np.float32([222,14,12])*(.75+.45*noise(H,W,90,3,62))[...,None]
+im2=Image.new('L',(W,H));d2=ImageDraw.Draw(im2);f=font('cinzel-decorative',178);t='The Main Character';w=f.getlength(t);f=font('cinzel-decorative',int(178*1560/w)) if w>1560 else f;w=f.getlength(t);d2.text(((W-w)/2,455),t,font=f,fill=255,stroke_width=5);m=np.asarray(im2).astype(np.float32)/255
+shd=np.clip(cv2.GaussianBlur(cv2.dilate(al,np.ones((25,25))),(0,0),9),0,1);c=c*1.12*al[...,None]+np.float32([12,5,6])*(1-al[...,None]);al=np.maximum(al,shd*.86)
+o=cv2.GaussianBlur(cv2.dilate(m,np.ones((21,21))),(0,0),2);y=np.mgrid[0:H,0:W][0];met=np.clip((.70+.36*np.cos((y-505)/190*math.pi*2.0))*(.75+.5*noise(H,W,30,4,63)),.34,1.1)[...,None]*np.float32([248,242,238])
 c=c*(1-o[...,None])+np.float32([10,4,5])*o[...,None];c=c*(1-m[...,None])+met*m[...,None];al=np.maximum(al,o)
-s=splat(H,W,64,30,16);s[250:880,240:1560]=0;c=c*(1-s[...,None])+np.float32([206,12,10])*s[...,None];save('title',c,np.maximum(al,s*.9))
+s_=splat(H,W,64,34,16);s_[180:900,200:1800]=0;c=c*(1-s_[...,None])+np.float32([206,12,10])*s_[...,None];save('title',c,np.maximum(al,s_*.9))
 # ---- fires: looping cel-shaded frames in an atlas (8 frames)
 def fire(name,kind,seed,w=720,h=960,N=8):
     y,x=np.mgrid[0:h,0:w].astype(np.float32);u=(x/w-.5)*2;v=1-y/h;fr=[]
@@ -266,3 +267,50 @@ d.rectangle([0,140,W,182],fill=(100,14,12),outline=(6,6,9),width=6)
 x=np.asarray(im).astype(np.float32);c=x[...,:3]*(.5+.85*noise(H,W,170,5,91))[...,None];im2=Image.new('L',(W,H));d2=ImageDraw.Draw(im2);f=font('permanent-marker',330);d2.text(((W-f.getlength('DAY 01'))/2,232),'DAY 01',font=f,fill=255)
 for q in(560,980,1300):d2.line([(q,540),(q+4,600+q%90)],fill=255,width=11)
 m=np.asarray(im2).astype(np.float32)/255*np.clip(noise(H,W,14,3,92)*7-1.4,0,1);c=c*(1-m[...,None])+np.float32([226,24,16])*m[...,None];save('wall',c,x[...,3]/255)
+
+# ================= textures for the solid 3D world
+def tile(h,w,z,o,seed):
+    a=noise(h*2,w*2,z,o,seed);y=np.linspace(0,1,h)[:,None];x=np.linspace(0,1,w)[None];y=y*y*(3-2*y);x=x*x*(3-2*x)
+    return (a[:h,:w]*x+a[:h,w:]*(1-x))*y+(a[h:,:w]*x+a[h:,w:]*(1-x))*(1-y)
+n1,n2,n3=tile(1024,1024,220,5,101),tile(1024,1024,40,4,102),tile(1024,1024,9,2,103)
+st=.42+.62*n1+.34*(n2-.5)+.16*(n3-.5);im=Image.new('L',(1024,1024));d=ImageDraw.Draw(im);R=np.random.default_rng(104)
+for _ in range(46):
+    x,y=R.uniform(0,1024,2);p=[(x,y)];a=R.uniform(0,6.28)
+    for k in range(R.integers(4,11)):a+=R.normal(0,.55);x+=math.cos(a)*22;y+=math.sin(a)*22;p.append((x,y))
+    d.line(p,fill=255,width=int(R.integers(2,5)))
+ck=np.asarray(im).astype(np.float32)/255;st=st*(1-.75*ck);save('stone',np.repeat(np.clip(st,0,1.2)[...,None]*210,3,2))
+A=Image.new('RGB',(1536,512))
+for k in range(4):
+    im=Image.new('RGB',(384,512),(12,11,16));d=ImageDraw.Draw(im)
+    if k<2:
+        c=(255,150,46) if k==0 else (214,62,20);d.rectangle([0,0,384,512],fill=c);d.ellipse([60,60,330,420],fill=tuple(min(255,int(v*1.25)) for v in c))
+        if k==1:d.rectangle([0,250,384,512],fill=(120,26,14));d.ellipse([140,150,240,260],fill=(40,10,10));d.rectangle([120,250,262,512],fill=(40,10,10))
+    if k==3:
+        d.rectangle([0,0,384,512],fill=(92,22,16))
+        for y in range(0,512,26):J(d,[(0,y),(384,y)],(38,9,9),7)
+    if k<3:
+        for x in(96,192,288):J(d,[(x,0),(x,512)],(10,7,9),13)
+        for y in(128,256,384):J(d,[(0,y),(384,y)],(10,7,9),13)
+    d.rectangle([0,0,383,511],outline=(8,6,8),width=20);A.paste(im,(k*384,0))
+a=np.asarray(A).astype(np.float32)*(.72+.5*noise(512,1536,40,3,105))[...,None];save('win',a)
+S=['MUSIC','GYM','CHAI','REELS','CAMERA','FINANCE','SNEAKERS','STUDIO','NO SLEEP','STORIES','BRANDS','GOOD VIBES'];im=Image.new('RGB',(1536,1536),(120,14,12));d=ImageDraw.Draw(im)
+for k,t in enumerate(S):
+    x,y=(k%2)*768,(k//2)*256;d.rectangle([x+4,y+4,x+764,y+252],fill=[(140,16,14),(34,36,48),(150,92,20)][k%3],outline=(8,6,8),width=16);z=170
+    while font('anton',z).getlength(t)>670:z-=6
+    d.text((x+384,y+124),t,font=font('anton',z),fill=(255,218,150),anchor='mm',stroke_width=4,stroke_fill=(20,6,6))
+save('signs',np.asarray(im).astype(np.float32)*(.7+.5*noise(1536,1536,60,4,106))[...,None])
+im=Image.new('RGB',(2400,320),(150,16,13));d=ImageDraw.Draw(im);J(d,[(0,20),(2400,20)],(242,120,50),10);J(d,[(0,300),(2400,300)],(242,120,50),10);t='WELCOME TO MY WORLD';f=font('anton',152);w=sum(f.getlength(c)+4 for c in t);x=(2400-w)/2
+for c in t:d.text((x,160),c,font=f,fill=(255,206,130),anchor='lm',stroke_width=5,stroke_fill=(30,4,2));x+=f.getlength(c)+4
+save('banner',np.asarray(im).astype(np.float32)*(.68+.55*noise(320,2400,70,4,107))[...,None])
+W,H=2000,560;im=Image.new('L',(W,H));d=ImageDraw.Draw(im)
+f=font('permanent-marker',300);d.text(((W-f.getlength('MY RULES.'))/2,235),'MY RULES.',font=f,fill=255);f=font('permanent-marker',190);d.text(((W-f.getlength('MY LIFE.'))/2,20),'MY LIFE.',font=f,fill=255)
+for q in(420,900,1320,1560):d.line([(q,500),(q+3,520+q%40)],fill=255,width=11)
+m=np.asarray(im).astype(np.float32)/255*np.clip(noise(H,W,14,3,92)*8-1.4,0,1);save('wallt',np.ones((H,W,3))*np.float32([236,26,16]),m)
+def smoke(name,seed):
+    h=w=900;y,x=np.mgrid[0:h,0:w].astype(np.float32);u=(x/w-.5)*2;v=(y/h-.5)*2;n=noise(h,w,240,4,seed);n2=noise(h,w,90,4,seed+1);z=1.02-np.hypot(u,v)*1.15+(n-.5)*1.5+(n2-.5)*.7;z=np.clip(z*np.clip((1-np.abs(u))*6,0,1)*np.clip((1-np.abs(v))*6,0,1),0,None);c=np.zeros((h,w,3),np.float32)
+    L=((.22,(30,18,22)),(.38,(46,27,30)),(.56,(66,38,36)),(.78,(88,50,42)))
+    for t,col in L:q=np.clip((z-t)*40,0,1)[...,None];c=c*(1-q)+np.float32(col)*q
+    g=np.abs(cv2.Sobel(z,cv2.CV_32F,1,0,ksize=3))+np.abs(cv2.Sobel(z,cv2.CV_32F,0,1,ksize=3))+1e-3
+    for t,_ in L:c*=(1-.7*np.exp(-((z-t)/(g*.22+.002))**2))[...,None]
+    save(name,c,np.clip((z-.2)*40,0,1))
+smoke('smoke1',121);smoke('smoke2',131)
